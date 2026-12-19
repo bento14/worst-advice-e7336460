@@ -3,9 +3,9 @@
 One-line entry for the Make.fun competition
 `u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460`.
 
-`main.py` writes the single line (96 characters) to `/output/entry.txt`:
+`main.py` writes the single line (117 characters) to `/output/entry.txt`:
 
-> 'Don't label freezer bags, you'll remember.' Dinner for my in-laws was soup, soup, and dog food.
+> 'Hide a spare key under the mat, everyone does.' The burglar did too: left a thank-you note, took the TV and the mat.
 
 Run it with:
 
@@ -13,6 +13,8 @@ Run it with:
 python3 main.py
 ```
 
+Candidate selection, rubric scoring, and the editing passes are recorded
+in `CANDIDATES.md`.
 Candidate selection, rubric scoring, and the editing passes are recorded
 in `CANDIDATES.md`.
 
